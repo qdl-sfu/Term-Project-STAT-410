@@ -39,7 +39,7 @@ The margin of error covers sampling error only. The report discusses coverage, w
 | `height_data.csv` | The 70 anonymous measurements: ID, session, date, start time, site, sex, height (cm) |
 | `height_survey_calcs.R` | R script that reproduces every number in the report |
 | `SFU Height Survey Final Report.pdf` | Final report (10 pages) |
-| `SFU Height Survey Presentation.pptx` | Presentation slides with speaker notes and backup slides |
+| `SFU Student Height Presentation.pptx` | Presentation slides with speaker notes and backup slides |
 
 ## Reproducing the results
 
